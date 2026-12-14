@@ -1,11 +1,6 @@
 #!/bin/bash
 
 # name: kosay riahi
-# student code: s20
-# program code: nx220
-# lecturer: michael
-# project: soc analyst project: checker
-# date: june 2025
 
 log_path="/var/log/checker.log"
 
